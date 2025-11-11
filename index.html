@@ -1,0 +1,364 @@
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="A modern, responsive, and professional website built with HTML, CSS, Bootstrap, and JavaScript.">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Modern Responsive Website</title>
+    <!-- Preconnects for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Main CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Skip Link for accessibility -->
+    <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to content</a>
+
+    <!-- Sticky Navigation -->
+    <nav id="siteNav" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="#" aria-label="Homepage">
+          <i class="bi bi-lightning-charge-fill text-accent me-2" aria-hidden="true"></i>
+          <span>BEKKK$</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Hero Section -->
+      <section id="home" class="hero-section position-relative overflow-hidden">
+        <div class="container">
+          <div class="row align-items-center py-5">
+            <div class="col-lg-6 order-2 order-lg-1 hero-copy">
+              <h1 class="display-5 fw-bold lh-tight mb-3">Design. Build. Elevate.</h1>
+              <p class="lead text-secondary">We craft beautiful, responsive, and accessible websites that perform brilliantly on every device.</p>
+              <div class="d-flex gap-3 mt-4">
+                <a href="#contact" class="btn btn-accent btn-lg px-4">Get Started</a>
+                <a href="#portfolio" class="btn btn-outline-light btn-lg px-4">View Work</a>
+              </div>
+              <ul class="list-unstyled d-flex gap-4 mt-4 text-secondary small">
+                <li><i class="bi bi-check2-circle me-1 text-accent"></i>Fast</li>
+                <li><i class="bi bi-check2-circle me-1 text-accent"></i>Responsive</li>
+                <li><i class="bi bi-check2-circle me-1 text-accent"></i>Accessible</li>
+              </ul>
+            </div>
+            <div class="col-lg-6 order-1 order-lg-2 text-center">
+              <div class="hero-visual mx-auto">
+                <img class="img-fluid rounded-4 shadow-lg" src="https://images.unsplash.com/photo-1551281044-8b89c9a2cd67?q=80&w=1200&auto=format&fit=crop" alt="Abstract desk setup representing modern web design">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-gradient" aria-hidden="true"></div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section-padding bg-body">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <img class="img-fluid rounded-4 shadow about-image" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1200&auto=format&fit=crop" alt="Team collaborating around a table">
+            </div>
+            <div class="col-lg-6">
+              <span class="badge text-bg-accent mb-3">Who We Are</span>
+              <h2 class="fw-bold mb-3">A design-first team focused on outcomes</h2>
+              <p class="text-secondary">We blend strategy, design, and engineering to ship experiences users love. Our process is transparent, collaborative, and optimized for speed without compromising quality.</p>
+              <div class="row g-3 mt-3">
+                <div class="col-sm-6">
+                  <div class="icon-card">
+                    <i class="bi bi-rocket-takeoff" aria-hidden="true"></i>
+                    <div>
+                      <h6 class="mb-1">Rapid Delivery</h6>
+                      <p class="text-secondary small mb-0">Iterative sprints and predictable timelines.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="icon-card">
+                    <i class="bi bi-shield-check" aria-hidden="true"></i>
+                    <div>
+                      <h6 class="mb-1">Quality Built-in</h6>
+                      <p class="text-secondary small mb-0">Accessibility and performance as defaults.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section-padding">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span class="badge text-bg-accent mb-2">What We Do</span>
+            <h2 class="fw-bold">Services</h2>
+            <p class="text-secondary">Full-stack capabilities to take your idea from concept to launch.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 hover-lift">
+                <div class="card-body">
+                  <div class="feature-icon mb-3"><i class="bi bi-phone"></i></div>
+                  <h5 class="card-title">Responsive Web Design</h5>
+                  <p class="card-text text-secondary">Fluid layouts, flexible media, and delightful interactions across devices.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 hover-lift">
+                <div class="card-body">
+                  <div class="feature-icon mb-3"><i class="bi bi-window-stack"></i></div>
+                  <h5 class="card-title">Web Applications</h5>
+                  <p class="card-text text-secondary">Modern frameworks, scalable architecture, and maintainable codebases.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 hover-lift">
+                <div class="card-body">
+                  <div class="feature-icon mb-3"><i class="bi bi-bar-chart-line"></i></div>
+                  <h5 class="card-title">SEO & Performance</h5>
+                  <p class="card-text text-secondary">Best practices and optimizations that help your site rank and load fast.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="section-padding bg-body">
+        <div class="container">
+          <div class="d-flex flex-wrap align-items-end justify-content-between mb-4">
+            <div>
+              <span class="badge text-bg-accent mb-2">Our Work</span>
+              <h2 class="fw-bold mb-0">Portfolio</h2>
+            </div>
+            <div class="filter-controls" role="toolbar" aria-label="Portfolio filters">
+              <button class="btn btn-sm btn-outline-secondary active" data-filter="all" type="button">All</button>
+              <button class="btn btn-sm btn-outline-secondary" data-filter="web" type="button">Web</button>
+              <button class="btn btn-sm btn-outline-secondary" data-filter="app" type="button">App</button>
+              <button class="btn btn-sm btn-outline-secondary" data-filter="brand" type="button">Brand</button>
+            </div>
+          </div>
+
+          <div class="row g-4" id="portfolioGrid">
+            <!-- Item -->
+             <div class="col-sm-6 col-lg-4 portfolio-item" data-category="web">
+              <div class="portfolio-card">
+                <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3" alt="Dashboard interface on laptop screen">
+                <div class="overlay">
+                  <div>
+                    <h6>Analytics Dashboard</h6>
+                    <span class="badge text-bg-dark">Web</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Item -->
+            <div class="col-sm-6 col-lg-4 portfolio-item" data-category="app">
+              <div class="portfolio-card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3" alt="Mobile app screens on smartphone">
+                <div class="overlay">
+                  <div>
+                    <h6>Productivity App</h6>
+                    <span class="badge text-bg-dark">App</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Item -->
+            <div class="col-sm-6 col-lg-4 portfolio-item" data-category="brand">
+              <div class="portfolio-card">
+                <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3" alt="Branded stationery with clean typography">
+                <div class="overlay">
+                  <div>
+                    <h6>Identity System</h6>
+                    <span class="badge text-bg-dark">Brand</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Item -->
+             <div class="col-sm-6 col-lg-4 portfolio-item" data-category="web">
+              <div class="portfolio-card">
+                <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3" alt="Website design preview on monitor">
+                <div class="overlay">
+                  <div>
+                    <h6>Marketing Site</h6>
+                    <span class="badge text-bg-dark">Web</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Item -->
+            <div class="col-sm-6 col-lg-4 portfolio-item" data-category="app">
+              <div class="portfolio-card">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3" alt="Team collaborating on tablets and laptops">
+                <div class="overlay">
+                  <div>
+                    <h6>Team Collaboration</h6>
+                    <span class="badge text-bg-dark">App</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Item -->
+            <div class="col-sm-6 col-lg-4 portfolio-item" data-category="brand">
+              <div class="portfolio-card">
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3" alt="Minimal product packaging">
+                <div class="overlay">
+                  <div>
+                    <h6>Packaging Concepts</h6>
+                    <span class="badge text-bg-dark">Brand</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="section-padding">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span class="badge text-bg-accent mb-2">What Clients Say</span>
+            <h2 class="fw-bold">Testimonials</h2>
+            <p class="text-secondary">Real feedback from real partners.</p>
+          </div>
+          <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <figure class="text-center">
+                  <blockquote class="blockquote">
+                    <p class="lead">They delivered beyond expectations—fast, accessible, and beautiful.</p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    Jordan Lee, <cite title="Company">Northwind</cite>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="carousel-item">
+                <figure class="text-center">
+                  <blockquote class="blockquote">
+                    <p class="lead">A true partner who understands product, not just pixels.</p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    Priya Patel, <cite title="Company">Contoso</cite>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="carousel-item">
+                <figure class="text-center">
+                  <blockquote class="blockquote">
+                    <p class="lead">Clean code, great communication, and on-time delivery.</p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    Alex Kim, <cite title="Company">Globex</cite>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next" aria-label="Next testimonial">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section-padding bg-body">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-6">
+              <span class="badge text-bg-accent mb-3">Get in Touch</span>
+              <h2 class="fw-bold">Let’s build something great</h2>
+              <p class="text-secondary">Have a project in mind? Send us a message and we’ll respond within one business day.</p>
+              <ul class="list-unstyled text-secondary">
+                <li class="mb-2"><i class="bi bi-geo-alt me-2 text-accent" aria-hidden="true"></i>San Francisco, CA</li>
+                <li class="mb-2"><i class="bi bi-envelope me-2 text-accent" aria-hidden="true"></i>hello@example.com</li>
+                <li><i class="bi bi-telephone me-2 text-accent" aria-hidden="true"></i>+1 (555) 010-1234</li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" name="name" autocomplete="name" required aria-describedby="nameHelp">
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Please provide a valid email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" name="message" rows="5" minlength="10" maxlength="1000" required aria-describedby="messageHelp"></textarea>
+                    <div class="invalid-feedback">Please enter at least 10 characters.</div>
+                  </div>
+                  <div class="col-12 d-flex align-items-center">
+                    <input class="form-check-input me-2" type="checkbox" value="" id="consent" required>
+                    <label class="form-check-label small" for="consent">
+                      I agree to the processing of my personal data.
+                    </label>
+                    <div class="invalid-feedback d-block ms-2 d-none" id="consentFeedback">Consent is required.</div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent btn-lg w-100">Send Message</button>
+                    <p class="form-status small mt-2 mb-0" role="status" aria-live="polite"></p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-4 border-top">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div class="text-secondary small">&copy; <span id="year"></span> BrandName. All rights reserved.</div>
+        <ul class="nav small">
+          <li class="nav-item"><a class="nav-link px-2 text-secondary" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link px-2 text-secondary" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link px-2 text-secondary" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- JS: Bootstrap + App (deferred) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+
+
